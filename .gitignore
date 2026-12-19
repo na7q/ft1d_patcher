@@ -1,0 +1,8 @@
+# never commit Yaesu firmware or anything derived from it
+*.exe
+*.bin
+*.zip
+*listing*.txt
+
+__pycache__/
+*.pyc
